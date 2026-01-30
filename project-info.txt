@@ -6,4 +6,3 @@ Features:
 
 User authentication
 Workout tracking
-EOF
